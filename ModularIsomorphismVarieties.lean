@@ -1,0 +1,6 @@
+module
+
+public import ModularIsomorphismVarieties.ChallengeDefs
+public import ModularIsomorphismVarieties.Defs
+public import ModularIsomorphismVarieties.FrobeniusDescent
+public import ModularIsomorphismVarieties.MainTheorems

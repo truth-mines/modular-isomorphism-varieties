@@ -1,0 +1,48 @@
+{
+  "title": "General-Field Resolution of Garcia-Lucas-Margolis Problem 5.6 and Characteristic-2 Parity Classification (Lean 4)",
+  "description": "Machine-checked Lean 4.35.0 proof resolving Problem 5.6 of Diego Garcia-Lucas and Leo Margolis (Forum Mathematicum 36(5), 1321-1340, 2024; arXiv:2306.06957) and establishing the complete GL_{2r}(F) parity classification of the characteristic-2 varieties V_F(g_{r,k}, h_r) studied by Chih-Chiang Kao and Wei-Liang Sun (arXiv:2611.38589, November 2026). Holds over every field F of characteristic 2 (finite, infinite, algebraic, transcendental, or imperfect) and every r >= 1 via characteristic-2 polarization, Frobenius descent of Lagrangian r-planes to F_2, exact F_2 quadratic zero counts, and Kao and Sun's linear involution. Verified in Lean 4 using only the three standard axioms (propext, Classical.choice, Quot.sound) with no sorry and no native_decide.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "tomato414941"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "modular isomorphism problem",
+    "characteristic two",
+    "quadratic forms",
+    "cubic forms",
+    "Frobenius descent",
+    "linear equivalence of varieties"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1515/forum-2023-0237",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2306.06957",
+      "relation": "cites",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2611.38589",
+      "relation": "cites",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.38589",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1365/s13291-022-00249-5",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}

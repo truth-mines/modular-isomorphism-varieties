@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ModularIsomorphismVarieties.no_halfDim_subspace_in_elliptic_variety",
+    "ModularIsomorphismVarieties.no_linearEquiv_modularIsomorphism_varieties",
+    "ModularIsomorphismVarieties.garciaLucas_margolis_problem_five_six",
+    "ModularIsomorphismVarieties.linearEquiv_shiftedVarieties_iff_parity",
+    "ModularIsomorphismVarieties.garciaLucasMargolisProblemFiveSix_proved",
+    "ModularIsomorphismVarieties.charTwoModularIsomorphismVarietiesNonEquivalent_proved",
+    "ModularIsomorphismVarieties.charTwoShiftedVarietiesParityClassification_proved"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
